@@ -7,3 +7,7 @@ Cliente:
 Posee un objeto vacio que se activa cuando se entra a la pantalla de juego que comienza a correr el script que comienza el hilo para recibir informacion por parte del servidor, ya sea para spawnear los tokens, o para la victoria o actualizar los tiempos en pantalla de los jugadores. Esta clase tambien es un singleton, siempre se necesita enviar y recibir mensajes por el mismo canal.  
 
 La función de tokenSpawner va a recibir un string que va a ser el tipo de token a usar y el dato que este va a contener, esta función va a tener otras funciones auxiliares directamente relacionadas a unity que en base a esos datos que recibe esta función generará en el mapa un objeto que puede ser tomado por los diferentes jugadores para agregarlo al árbol que corresponde.
+
+GUI y Recepcion de Input(Entradas):
+
+Para este proyecto se utilizó el programa de Unity como motor para hacer la GUI del juego. Con ayuda del sistema de entradas de Unity, se implementó un InputManager que permitiera a cuatro jugadores conectarse al juego a través de teclados o controles, asignando a cada jugador un personaje seleccionable. Una vez elegidos los personajes correspondientes, los jugadores pueden controlar a estos por medio de algoritmos desarrollados con ayuda del motor de física de Unity. De tal manera que las entradas proporcionadas por lo controles están relacionadas a acciones como simular velocidad y fuerzas. Además, esta GUI está conectada con el cliente, de tal manera que al recibir información proveniente del servidor, puedan ocurrir cambios gráficos.

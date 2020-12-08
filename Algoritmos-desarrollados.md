@@ -4,4 +4,6 @@ Agregar tambien que las clases del servidor, el generador de tokens, la clase de
 
 Cliente:
 
+Posee un objeto vacio que se activa cuando se entra a la pantalla de juego que comienza a correr el script que comienza el hilo para recibir informacion por parte del servidor, ya sea para spawnear los tokens, o para la victoria o actualizar los tiempos en pantalla de los jugadores. Esta clase tambien es un singleton, siempre se necesita enviar y recibir mensajes por el mismo canal.  
+
 La función de tokenSpawner va a recibir un string que va a ser el tipo de token a usar y el dato que este va a contener, esta función va a tener otras funciones auxiliares directamente relacionadas a unity que en base a esos datos que recibe esta función generará en el mapa un objeto que puede ser tomado por los diferentes jugadores para agregarlo al árbol que corresponde.

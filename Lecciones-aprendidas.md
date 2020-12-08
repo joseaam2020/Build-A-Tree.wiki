@@ -1,1 +1,5 @@
-...
+- Una de las lecciones aprendidas es el comunicar un servidor de Java con un cliente en Unity programado en C#, ademas de una manera distinta de enviar y recibir informacion por medio de los mismos sockets, ya que previamente se trabajaban dentro del mismo java, pero ahora al ser entre lenguajes distintos el mensaje debe de ser enviado en formato de bytes, por lo que se debia realizar la conversion al enviar y recibir.
+
+- Se aprendio tambien a realizar animaciones en Unity utlizando sprites y asignarle un programa a estos mismos que permita realizar acciones e interactuar con las animaciones.
+
+- Tambien se aprendio y comprendio mejor el funcionamiento de los arboles a nivel de codigo, asi como su implementacion y crear sus nodos respectivos, ya que no todos funcionan igual, por ejemplo, el b tiene un array que contiene a sus nodos hijos, mientras que los demas son solamente un dato por nodo y un hijo izquierdo o derecho.  
